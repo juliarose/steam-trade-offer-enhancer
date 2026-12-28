@@ -1,12 +1,25 @@
 # Changelog
 
+## [2.2.8] - 2026-08-07
+
+### Added
+- Halloween 2026 effects. <https://github.com/juliarose/steam-trade-offer-enhancer/pull/25>
+- Smissmas 2026 effects. <https://github.com/juliarose/steam-trade-offer-enhancer/pull/24>
+
+### Fixed
+
+- Broken killstreak and strange parts icon. <https://github.com/juliarose/steam-trade-offer-enhancer/pull/24>
+
 ## [2.2.9] - 2026-10-98
 
 ### Fixed
 - Buttons not displaying on initial page load. <https://github.com/juliarose/steam-trade-offer-enhancer/issues/23>
 
 ## [2.2.8] - 2026-08-07
+
+### Added
 - Smissmas 2025 effects.
+- Halloween 2025 effects.
 - Summer 2026 effects.
 
 ## [2.2.7] - 2025-11-20
